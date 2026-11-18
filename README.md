@@ -16,7 +16,7 @@
 
 - 💬 Ask me about **what ever you want to know/learn. 🤷‍♂️**
 
-- 📫 How to reach me **rishabhpatel1100@gmail.com**
+- 📫 How to reach me **rishabhpatel21.work@gmail.com**
 
 - 📄 Know about my experiences [[Resume](https://drive.google.com/file/d/108liehEoTZOvcfMJdaBbCEF-ABShd5Eu/view?usp=drive_link)]
 
