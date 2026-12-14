@@ -39,17 +39,10 @@ I build and maintain production SaaS with React, Next.js, TypeScript, Node.js, P
 </tr>
 </table>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=rishabhpatel21&label=Profile%20views&color=0e75b6&style=flat" alt="rishabhpatel21" /> </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=rishabhpatel21&label=Profile%20views&color=D4140D&style=flat" alt="Profile views" /></p>
 
-- 🔭 I’m currently working on [TapBridge.]
-
-- 🌱 I’m currently learning **Machine Learning, AI Agents.**
-
-- 🤝 I’m looking to collaborate on **building SAAS Products.**
-
-- 💬 Ask me about **what ever you want to know/learn. 🤷‍♂️**
-
-- 📫 How to reach me **rishabhpatel21.work@gmail.com**
+- 🌱 Currently learning **machine learning and AI agents**
+- 🤝 Looking to collaborate on **building SaaS products**
 
 ### Stack
 
@@ -92,8 +85,6 @@ AI image editor: remove a background, add text with Google Fonts, export in HD, 
 
 ### Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabhpatel21&bg_color=00000000&color=9E9E9E&title_color=9E9E9E&line=D4140D&point=D4140D&area=true&area_color=D4140D&hide_border=true" width="100%" alt="Contribution activity graph" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishabhpatel21/rishabhpatel21/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishabhpatel21/rishabhpatel21/output/github-snake.svg" />
@@ -106,18 +97,13 @@ AI image editor: remove a background, add text with Google Fonts, export in HD, 
 
 <h3 align="left">📫 Got an idea worth building? Let's talk.</h3>
 
-- **Full-time:** open to full stack software engineering (SDE) roles with React, Next.js, TypeScript and Node.js teams that build with AI tools.
+- **Full-time:** open to full-stack software engineering (SDE) roles with React, Next.js, TypeScript and Node.js teams that build with AI tools.
 - **Freelance:** taking on client projects, from SaaS and dashboards to desktop and mobile apps.
 - **Something new:** always up for a side project or an idea nobody has built yet. Bring the odd ones too.
-
-- **Reachout to me:** [rishabhpatel21.work@gmail.com ↗](mailto:rishabhpatel21.work@gmail.com)
+- **Reach out:** [rishabhpatel21.work@gmail.com ↗](mailto:rishabhpatel21.work@gmail.com)
 
 <sub>Based in Gujarat, India · IST (UTC+5:30)</sub>
-
 
 <a href="mailto:rishabhpatel21.work@gmail.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=D4140D&width=640&lines=%24+git+checkout+-b+your-idea;%24+git+commit+-m+%22Let%27s+build+something%22;%24+git+push+origin+collaboration;%24+echo+%22Open+to+full-time%2C+freelance+and+new+ideas%22" alt="$ git commit -m &quot;Let's build something&quot;" />
 </a>
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
